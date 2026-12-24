@@ -104,6 +104,9 @@ export class BudgeterBridge {
           },
           {
             verb: "status",
+            // A spend check is most useful mid-turn, exactly when the
+            // queue path would make it wait; the read is instant.
+            dispatch: "immediate",
             description: "Show current spend vs. soft/hard limits",
           },
         ],
